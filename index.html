@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ── Primary SEO ───────────────────────────────────────── -->
+  <title>devdude — Freelance Full-Stack Web Development | Java & Python Experts</title>
+  <meta name="description" content="devdude is a freelance full-stack development duo — Santhosh (Java/Spring Boot) & Jayaprakash (Python/Django). We build fast, scalable web apps, REST APIs, and digital products." />
+  <meta name="keywords" content="freelance web developer, full stack developer India, Java Spring Boot developer, Python Django developer, hire web developer, devdude" />
+  <meta name="author" content="devdude — Santhosh Jana & Jayaprakash R" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://devdude.in/" />
+
+  <!-- ── Open Graph (Facebook / LinkedIn) ─────────────────── -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://devdude.in/" />
+  <meta property="og:title"       content="devdude — Freelance Full-Stack Web Development" />
+  <meta property="og:description" content="Two expert developers. One shared mission — fast, scalable, production-grade web apps built with Java & Python." />
+  <meta property="og:image"       content="https://devdude.in/og-image.png" />
+  <meta property="og:site_name"   content="devdude" />
+  <meta property="og:locale"      content="en_IN" />
+
+  <!-- ── Twitter Card ─────────────────────────────────────── -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="devdude — Freelance Full-Stack Web Development" />
+  <meta name="twitter:description" content="Two expert developers. One shared mission — fast, scalable, production-grade web apps." />
+  <meta name="twitter:image"       content="https://devdude.in/og-image.png" />
+
+  <!-- ── Structured Data (JSON-LD) ────────────────────────── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "devdude",
+    "url": "https://devdude.in",
+    "description": "Freelance full-stack web development by Santhosh Jana and Jayaprakash R. Specialising in Java, Spring Boot, Python, Django, React and cloud deployment.",
+    "areaServed": "IN",
+    "serviceType": "Web Development",
+    "email": "jayaprakashr546@gmail.com",
+    "telephone": "+917094052841",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bangalore & Coimbatore",
+      "addressCountry": "IN"
+    },
+    "founders": [
+      { "@type": "Person", "name": "Santhosh Jana",  "jobTitle": "Java Full-Stack Developer",   "url": "https://santhosh-jana.github.io/My-portfolio-v1/" },
+      { "@type": "Person", "name": "Jayaprakash R",  "jobTitle": "Python Full-Stack Developer", "url": "https://jayaprakash-protfolio.netlify.app/" }
+    ],
+    "sameAs": [
+      "https://github.com/santhosh-jana",
+      "https://github.com/JayaPrakash0807",
+      "https://www.linkedin.com/in/santhoshjana/"
+    ]
+  }
+  </script>
+
+  <!-- ── Resource Hints ───────────────────────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="dns-prefetch" href="https://images.unsplash.com" />
+
+  <!-- ── External CSS ─────────────────────────────────────── -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="icon" type="image/svg+xml" href="./devdued_logo.svg" />
+</head>
+<body>
+<main>
+
+<!-- ══════════════════════════════════════════════════════════
+     PRELOADER
+══════════════════════════════════════════════════════════ -->
+<div id="preloader">
+  <div class="position-relative d-flex align-items-center justify-content-center">
+    <div class="loader-ring"></div>
+    <div class="loader-dot"></div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════════════════════ -->
+<nav id="navbar" class="navbar navbar-expand-md w-100">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="#home">
+      <img src="./devdued_logo.svg" alt="devdude logo" width="36" height="36" style="border-radius:8px;" />
+      <span class="brand-text">dev<span class="grad-text-tb">dude</span></span>
+    </a>
+
+    <!-- Hamburger -->
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links -->
+    <div class="collapse navbar-collapse" id="navbarMenu">
+      <ul class="navbar-nav ms-auto align-items-md-center gap-md-1 mt-3 mt-md-0">
+        <li class="nav-item"><a href="#home"      class="nav-link-custom">Home</a></li>
+        <li class="nav-item"><a href="#services"  class="nav-link-custom">Services</a></li>
+        <li class="nav-item"><a href="#portfolio" class="nav-link-custom">Portfolio</a></li>
+        <li class="nav-item"><a href="#contact"   class="nav-link-custom">Contact</a></li>
+        <li class="nav-item ms-md-3 mt-2 mt-md-0">
+          <a href="#contact" class="btn btn-glow px-4 py-2 text-decoration-none">Hire Us</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     HERO SECTION
+══════════════════════════════════════════════════════════ -->
+<section id="home" class="grid-bg position-relative overflow-hidden">
+
+  <!-- Orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <!-- Floating shapes (hidden on mobile via CSS) -->
+  <div class="shape-float" style="width:320px;height:320px;top:10%;right:5%;animation-duration:25s;"></div>
+  <div class="shape-float" style="width:180px;height:180px;bottom:15%;left:3%;animation-duration:18s;animation-direction:reverse;border-color:rgba(46,35,108,0.3)"></div>
+  <div class="shape-float" style="width:90px;height:90px;top:60%;right:20%;animation-duration:14s;border-color:rgba(234,232,216,0.1)"></div>
+
+  <div class="container position-relative z-rel py-5">
+    <div class="row align-items-center g-5 py-4">
+
+      <!-- Left: Text -->
+      <div class="col-12 col-md-6" data-aos="fade-right" data-aos-duration="900">
+
+        <div class="hero-badge mb-4">
+          <span style="width:8px;height:8px;border-radius:50%;background:var(--tb);display:inline-block;animation:pulse-dot 1.5s ease-in-out infinite;"></span>
+          Available for Projects
+        </div>
+
+        <h1 class="hero-title mb-4">
+          Build Your<br/>
+          <span class="grad-text">Digital Product</span><br/>
+          with Expert<br/>
+          <span id="typed-word" class="grad-text-tb"></span><span class="typed-cursor">|</span>
+        </h1>
+
+        <p class="mb-4" style="color:rgba(234,232,216,0.6);font-size:1.05rem;line-height:1.7;max-width:480px;">
+          We're two passionate full-stack developers turning ideas into production-grade
+          web applications — fast, clean, and built to scale.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="hero-btns d-flex flex-wrap gap-3 mb-5">
+          <a href="#contact" class="btn btn-glow px-4 py-3 d-inline-flex align-items-center gap-2">
+            <i class="ri-send-plane-line"></i> Hire Us
+          </a>
+          <a href="#portfolio" class="btn btn-outline-glow px-4 py-3 d-inline-flex align-items-center gap-2">
+            <i class="ri-eye-line"></i> View Work
+          </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-row d-flex flex-wrap gap-3">
+          <div class="stat-card">
+            <p class="stat-num grad-text-tb mb-0">2+</p>
+            <p class="mb-0" style="color:rgba(234,232,216,0.5);font-size:0.72rem;">Yrs Exp</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-num grad-text-tb mb-0">20+</p>
+            <p class="mb-0" style="color:rgba(234,232,216,0.5);font-size:0.72rem;">Projects</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-num grad-text-tb mb-0">100%</p>
+            <p class="mb-0" style="color:rgba(234,232,216,0.5);font-size:0.72rem;">Satisfaction</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-num grad-text-tb mb-0">5★</p>
+            <p class="mb-0" style="color:rgba(234,232,216,0.5);font-size:0.72rem;">Rating</p>
+          </div>
+        </div>
+
+        <!-- Mobile-only developer badges -->
+        <div class="mobile-hero-badges">
+          <div class="mobile-dev-badge glass">
+            <div class="mobile-dev-avatar bg-dp-tb">S</div>
+            <div>
+              <p class="mb-0 font-display text-cream" style="font-size:0.8rem;font-weight:600;line-height:1.2;">Santhosh</p>
+              <p class="mb-0 text-cream-muted" style="font-size:0.7rem;">Java Stack</p>
+            </div>
+          </div>
+          <div class="mobile-dev-badge glass">
+            <div class="mobile-dev-avatar bg-tb-dp">J</div>
+            <div>
+              <p class="mb-0 font-display text-cream" style="font-size:0.8rem;font-weight:600;line-height:1.2;">Jayaprakash</p>
+              <p class="mb-0 text-cream-muted" style="font-size:0.7rem;">Python Stack</p>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /col left -->
+
+      <!-- Right: Visual (hidden on mobile) -->
+      <div class="col-md-6 hero-visual" data-aos="fade-left" data-aos-duration="900" data-aos-delay="150">
+
+        <!-- Rings -->
+        <div class="hero-ring hero-ring-1"></div>
+
+        <!-- Ring-1 orbit icons (radius 150) -->
+        <span class="orbit-icon r1">⚡</span>
+        <span class="orbit-icon r1">🎨</span>
+        <span class="orbit-icon r1">📱</span>
+        <span class="orbit-icon r1">🚀</span>
+
+        <!-- Ring-0 orbit icons (radius 200) -->
+        <span class="orbit-icon r0">💻</span>
+        <span class="orbit-icon r0">🔧</span>
+        <span class="orbit-icon r0">🌐</span>
+
+        <!-- Santhosh floating card -->
+        <div class="hero-dev-card glass card-santhosh">
+          <div class="hero-dev-avatar bg-dp-tb">S</div>
+          <div>
+            <p class="mb-0 font-display text-cream" style="font-size:0.9rem;font-weight:600;">Santhosh Jana</p>
+            <p class="mb-0 text-cream-muted" style="font-size:0.75rem;">Java Full-Stack</p>
+          </div>
+        </div>
+
+        <!-- Jayaprakash floating card -->
+        <div class="hero-dev-card glass card-jaya">
+          <div class="hero-dev-avatar bg-tb-dp">J</div>
+          <div>
+            <p class="mb-0 font-display text-cream" style="font-size:0.9rem;font-weight:600;">Jayaprakash R</p>
+            <p class="mb-0 text-cream-muted" style="font-size:0.75rem;">Python Full-Stack</p>
+          </div>
+        </div>
+
+        <!-- Center badge -->
+        <div class="hero-center-badge glass">
+          <div class="hero-center-logo btn-glow">D²</div>
+          <p class="mb-0 text-cream-muted" style="font-size:0.72rem;font-weight:500;">devdude</p>
+        </div>
+
+      </div><!-- /col right -->
+
+    </div><!-- /row -->
+  </div><!-- /container -->
+</section>
+
+<hr class="divider" />
+
+
+<!-- ══════════════════════════════════════════════════════════
+     TEAM SECTION
+══════════════════════════════════════════════════════════ -->
+<section id="team" class="py-5 position-relative overflow-hidden">
+  <div class="orb orb-3" style="right:0;left:auto;top:0;"></div>
+  <div class="container position-relative z-rel py-4">
+
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-tag">The Team</div>
+      <h2 class="section-title fs-1">Meet the <span class="grad-text">Developers</span></h2>
+      <p class="text-cream-muted mt-3 mx-auto" style="max-width:520px;">
+        Two complementary skill sets. One shared vision — to build digital products that matter.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Santhosh -->
+      <div class="col-12 col-md-6" data-aos="fade-right" data-aos-duration="800">
+        <div class="team-card glass p-4 p-lg-5 h-100">
+          <div class="position-relative z-rel">
+            <div class="d-flex flex-wrap align-items-start gap-3 mb-4">
+              <div class="avatar-ring bg-dp-tb">S</div>
+              <div>
+                <h3 class="font-display text-cream mb-1" style="font-size:1.2rem;font-weight:700;">Santhoshjana D.</h3>
+                <p class="text-tb mb-2" style="font-size:0.85rem;font-weight:500;">Java Full-Stack Developer</p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="tech-tag">Java</span>
+                  <span class="tech-tag">Spring Boot</span>
+                  <span class="tech-tag">React</span>
+                </div>
+              </div>
+            </div>
+            <p class="text-cream-muted mb-4" style="line-height:1.7;">
+              2+ years crafting scalable web applications with Java, Spring Boot, and React.js.
+              Expert in RESTful APIs, Spring Security, JWT, and deploying to AWS. Passionate about
+              clean architecture and Agile delivery.
+            </p>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="tech-tag">Spring Security</span>
+              <span class="tech-tag">Hibernate</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">AWS</span>
+              <span class="tech-tag">Docker</span>
+            </div>
+            <a href="https://santhosh-jana.github.io/My-portfolio-v1/" target="_blank" rel="noopener"
+               class="btn btn-glow px-4 py-2 d-inline-flex align-items-center gap-2 text-decoration-none">
+              <i class="ri-external-link-line"></i> View Portfolio
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Jayaprakash -->
+      <div class="col-12 col-md-6" data-aos="fade-left" data-aos-duration="800">
+        <div class="team-card glass p-4 p-lg-5 h-100">
+          <div class="position-relative z-rel">
+            <div class="d-flex flex-wrap align-items-start gap-3 mb-4">
+              <div class="avatar-ring bg-tb-dp">J</div>
+              <div>
+                <h3 class="font-display text-cream mb-1" style="font-size:1.2rem;font-weight:700;">Jayaprakash R.</h3>
+                <p class="text-tb mb-2" style="font-size:0.85rem;font-weight:500;">Python Full-Stack Developer</p>
+                <div class="d-flex flex-wrap gap-1">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Django</span>
+                  <span class="tech-tag">UI Design</span>
+                </div>
+              </div>
+            </div>
+            <p class="text-cream-muted mb-4" style="line-height:1.7;">
+              Creative developer with a rare blend of engineering and design. Proficient in Python,
+              Django, Flask, and REST APIs. Brings a distinctive eye for UX earned through years of
+              visual design and creative brand work.
+            </p>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="tech-tag">Django REST</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">Canva</span>
+              <span class="tech-tag">Adobe XD</span>
+            </div>
+            <a href="https://jayaprakash-protfolio.netlify.app/" target="_blank" rel="noopener"
+               class="btn btn-glow px-4 py-2 d-inline-flex align-items-center gap-2 text-decoration-none">
+              <i class="ri-external-link-line"></i> View Portfolio
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+<hr class="divider" />
+
+
+<!-- ══════════════════════════════════════════════════════════
+     SERVICES SECTION
+══════════════════════════════════════════════════════════ -->
+<section id="services" class="py-5 grid-bg position-relative">
+  <div class="container position-relative z-rel py-4">
+
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-tag">What We Do</div>
+      <h2 class="section-title fs-1">Our <span class="grad-text">Services</span></h2>
+      <p class="text-cream-muted mt-3 mx-auto" style="max-width:520px;">
+        End-to-end web development services tailored to your business goals.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="zoom-in" data-aos-delay="0">
+        <div class="service-card glass p-4">
+          <div class="service-icon"><i class="ri-global-line text-tb"></i></div>
+          <h4 class="font-display text-cream mb-2" style="font-weight:700;">Web Development</h4>
+          <p class="text-cream-muted mb-0" style="font-size:0.875rem;line-height:1.65;">
+            End-to-end web solutions from architecture to deployment, built with modern stacks and best practices.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="zoom-in" data-aos-delay="80">
+        <div class="service-card glass p-4">
+          <div class="service-icon"><i class="ri-layout-line text-tb"></i></div>
+          <h4 class="font-display text-cream mb-2" style="font-weight:700;">Frontend Development</h4>
+          <p class="text-cream-muted mb-0" style="font-size:0.875rem;line-height:1.65;">
+            Pixel-perfect, responsive UIs using React.js, Bootstrap, and smooth micro-interactions that delight users.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="zoom-in" data-aos-delay="160">
+        <div class="service-card glass p-4">
+          <div class="service-icon"><i class="ri-server-line text-tb"></i></div>
+          <h4 class="font-display text-cream mb-2" style="font-weight:700;">Backend APIs</h4>
+          <p class="text-cream-muted mb-0" style="font-size:0.875rem;line-height:1.65;">
+            Robust REST APIs with Spring Boot or Django — secure authentication, optimized queries, scalable design.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="zoom-in" data-aos-delay="240">
+        <div class="service-card glass p-4">
+          <div class="service-icon"><i class="ri-stack-line text-tb"></i></div>
+          <h4 class="font-display text-cream mb-2" style="font-weight:700;">Full-Stack Projects</h4>
+          <p class="text-cream-muted mb-0" style="font-size:0.875rem;line-height:1.65;">
+            Complete product builds — SaaS platforms, dashboards, e-commerce — from database design to UI delivery.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="zoom-in" data-aos-delay="320">
+        <div class="service-card glass p-4">
+          <div class="service-icon"><i class="ri-database-2-line text-tb"></i></div>
+          <h4 class="font-display text-cream mb-2" style="font-weight:700;">Database Design</h4>
+          <p class="text-cream-muted mb-0" style="font-size:0.875rem;line-height:1.65;">
+            MySQL, PostgreSQL, MongoDB — optimized schemas, migrations, and data-layer architecture for scale.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="zoom-in" data-aos-delay="400">
+        <div class="service-card glass p-4">
+          <div class="service-icon"><i class="ri-cloud-line text-tb"></i></div>
+          <h4 class="font-display text-cream mb-2" style="font-weight:700;">Cloud & Deployment</h4>
+          <p class="text-cream-muted mb-0" style="font-size:0.875rem;line-height:1.65;">
+            AWS EC2/S3, Docker containerisation, CI/CD pipelines — we make sure your app stays live and fast.
+          </p>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+<hr class="divider" />
+
+
+<!-- ══════════════════════════════════════════════════════════
+     PORTFOLIO SECTION
+══════════════════════════════════════════════════════════ -->
+<section id="portfolio" class="py-5 position-relative overflow-hidden">
+  <div class="orb orb-1" style="top:auto;bottom:-100px;left:auto;right:-200px;"></div>
+  <div class="container position-relative z-rel py-4">
+
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-tag">Our Work</div>
+      <h2 class="section-title fs-1">Featured <span class="grad-text">Projects</span></h2>
+      <p class="text-cream-muted mt-3 mx-auto" style="max-width:520px;">
+        A selection of projects we've designed, built, and shipped.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="portfolio-card glass h-100">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1555421689-d68471e189f2?w=600&q=80" alt="IT Helpdesk System" loading="eager" fetchpriority="high" />
+            <div class="overlay"></div>
+          </div>
+          <div class="p-4">
+            <h5 class="font-display text-cream mb-2" style="font-weight:700;">IT Helpdesk System</h5>
+            <p class="text-cream-muted mb-3" style="font-size:0.83rem;">Role-based ticket management with real-time updates and dashboard analytics.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Spring Boot</span>
+              <span class="tech-tag">MySQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+        <div class="portfolio-card glass h-100">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80" alt="GreatKart" loading="lazy" />
+            <div class="overlay"></div>
+          </div>
+          <div class="p-4">
+            <h5 class="font-display text-cream mb-2" style="font-weight:700;">GreatKart E-Commerce</h5>
+            <p class="text-cream-muted mb-3" style="font-size:0.83rem;">Full-featured e-commerce platform with payment gateway, cart, and admin panel.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="tech-tag">Django</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">Payment API</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+        <div class="portfolio-card glass h-100">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&q=80" alt="Task Manager" loading="lazy" />
+            <div class="overlay"></div>
+          </div>
+          <div class="p-4">
+            <h5 class="font-display text-cream mb-2" style="font-weight:700;">Advanced Task Manager</h5>
+            <p class="text-cream-muted mb-3" style="font-size:0.83rem;">JWT-secured task management with RBAC, real-time notifications, and AWS hosting.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="tech-tag">Spring Boot</span>
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">AWS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="240">
+        <div class="portfolio-card glass h-100">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=600&q=80" alt="Bus Pass" loading="lazy" />
+            <div class="overlay"></div>
+          </div>
+          <div class="p-4">
+            <h5 class="font-display text-cream mb-2" style="font-weight:700;">Bus Pass System</h5>
+            <p class="text-cream-muted mb-3" style="font-size:0.83rem;">Digital bus pass management with user registration, QR generation, and admin controls.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Django</span>
+              <span class="tech-tag">MySQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="320">
+        <div class="portfolio-card glass h-100">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" alt="Dashboard" loading="lazy" />
+            <div class="overlay"></div>
+          </div>
+          <div class="p-4">
+            <h5 class="font-display text-cream mb-2" style="font-weight:700;">E-Commerce Dashboard</h5>
+            <p class="text-cream-muted mb-3" style="font-size:0.83rem;">Secure admin dashboard for product, user, and order management with analytics charts.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="tech-tag">Spring Boot</span>
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Bootstrap</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+        <div class="portfolio-card glass h-100">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=600&q=80" alt="ChatTunes" loading="lazy" />
+            <div class="overlay"></div>
+          </div>
+          <div class="p-4">
+            <h5 class="font-display text-cream mb-2" style="font-weight:700;">ChatTunes App</h5>
+            <p class="text-cream-muted mb-3" style="font-size:0.83rem;">Real-time chat application with music integration and expressive UI animations.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="tech-tag">Django</span>
+              <span class="tech-tag">WebSocket</span>
+              <span class="tech-tag">PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+<hr class="divider" />
+
+
+<!-- ══════════════════════════════════════════════════════════
+     WHY CHOOSE US
+══════════════════════════════════════════════════════════ -->
+<section id="why" class="py-5 grid-bg position-relative">
+  <div class="container position-relative z-rel py-4">
+
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-tag">Why Us</div>
+      <h2 class="section-title fs-1">The <span class="grad-text">devdude</span> Advantage</h2>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="0">
+        <div class="why-card glass p-4">
+          <div class="why-icon btn-glow">
+            <i class="ri-rocket-2-line text-cream"></i>
+          </div>
+          <h5 class="font-display text-cream mb-2" style="font-weight:700;font-size:1rem;">Fast Delivery</h5>
+          <p class="text-cream-muted mb-0" style="font-size:0.83rem;line-height:1.6;">
+            Agile sprints, clear milestones — we ship on time, every time.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+        <div class="why-card glass p-4">
+          <div class="why-icon btn-glow">
+            <i class="ri-code-s-slash-line text-cream"></i>
+          </div>
+          <h5 class="font-display text-cream mb-2" style="font-weight:700;font-size:1rem;">Clean Code</h5>
+          <p class="text-cream-muted mb-0" style="font-size:0.83rem;line-height:1.6;">
+            SOLID principles, proper architecture, and thorough documentation.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+        <div class="why-card glass p-4">
+          <div class="why-icon btn-glow">
+            <i class="ri-money-dollar-circle-line text-cream"></i>
+          </div>
+          <h5 class="font-display text-cream mb-2" style="font-weight:700;font-size:1rem;">Affordable</h5>
+          <p class="text-cream-muted mb-0" style="font-size:0.83rem;line-height:1.6;">
+            Agency quality at freelancer rates — transparent quotes, no surprises.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+        <div class="why-card glass p-4">
+          <div class="why-icon btn-glow">
+            <i class="ri-customer-service-2-line text-cream"></i>
+          </div>
+          <h5 class="font-display text-cream mb-2" style="font-weight:700;font-size:1rem;">24/7 Support</h5>
+          <p class="text-cream-muted mb-0" style="font-size:0.83rem;line-height:1.6;">
+            Post-launch support and maintenance — we're with you for the long run.
+          </p>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+<hr class="divider" />
+
+
+<!-- ══════════════════════════════════════════════════════════
+     TESTIMONIALS
+══════════════════════════════════════════════════════════ -->
+<section id="testimonials" class="py-5 position-relative">
+  <div class="container position-relative z-rel py-4">
+
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-tag">Client Love</div>
+      <h2 class="section-title fs-1">What They <span class="grad-text">Say</span></h2>
+    </div>
+
+    <!-- Slider -->
+    <div class="overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+      <div class="testimonial-track" id="tTrack">
+
+        <!-- Slide 1 -->
+        <div class="testimonial-slide">
+          <div class="glass rounded-4 p-4 p-lg-5 text-center mx-auto" style="max-width:720px;">
+            <p class="quote-icon mb-3">"</p>
+            <p class="text-cream-muted mb-4" style="font-size:1.05rem;line-height:1.75;">
+              devdude delivered our startup's dashboard in under 3 weeks — clean code, great design, and they were responsive throughout. Couldn't ask for more from a freelance team.
+            </p>
+            <div class="d-flex align-items-center justify-content-center gap-3 mb-3">
+              <div style="width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--cream);" class="bg-dp-tb font-display">A</div>
+              <div class="text-start">
+                <p class="font-display text-cream mb-0" style="font-weight:600;">Arjun Mehta</p>
+                <p class="text-cream-muted mb-0" style="font-size:0.8rem;">CTO, LaunchFast</p>
+              </div>
+            </div>
+            <div class="d-flex justify-content-center gap-1">
+              <i class="ri-star-fill" style="color:#FBBF24;"></i>
+              <i class="ri-star-fill" style="color:#FBBF24;"></i>
+              <i class="ri-star-fill" style="color:#FBBF24;"></i>
+              <i class="ri-star-fill" style="color:#FBBF24;"></i>
+              <i class="ri-star-fill" style="color:#FBBF24;"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="testimonial-slide">
+          <div class="glass rounded-4 p-4 p-lg-5 text-center mx-auto" style="max-width:720px;">
+            <p class="quote-icon mb-3">"</p>
+            <p class="text-cream-muted mb-4" style="font-size:1.05rem;line-height:1.75;">
+              The API integration was flawless and the UI they built is stunning. Santhosh and Jaya were professional, communicative, and delivered exactly what was promised.
+            </p>
+            <div class="d-flex align-items-center justify-content-center gap-3 mb-3">
+              <div style="width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--cream);" class="bg-tb-dp font-display">P</div>
+              <div class="text-start">
+                <p class="font-display text-cream mb-0" style="font-weight:600;">Priya Sundaram</p>
+                <p class="text-cream-muted mb-0" style="font-size:0.8rem;">Founder, ShopEase</p>
+              </div>
+            </div>
+            <div class="d-flex justify-content-center gap-1">
+              <i class="ri-star-fill" style="color:#FBBF24;"></i>
+              <i class="ri-star-fill" style="color:#FBBF24;"></i>
+              <i class="ri-star-fill" style="color:#FBBF24;"></i>
+              <i class="ri-star-fill" style="color:#FBBF24;"></i>
+              <i class="ri-star-fill" style="color:#FBBF24;"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="testimonial-slide">
+          <div class="glass rounded-4 p-4 p-lg-5 text-center mx-auto" style="max-width:720px;">
+            <p class="quote-icon mb-3">"</p>
+            <p class="text-cream-muted mb-4" style="font-size:1.05rem;line-height:1.75;">
+              Hired devdude for a full-stack revamp of our platform. They nailed the performance improvements and even suggested UX enhancements we hadn't thought of. Highly recommend.
+            </p>
+            <div class="d-flex align-items-center justify-content-center gap-3 mb-3">
+              <div style="width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--cream);" class="bg-dp-tb font-display">R</div>
+              <div class="text-start">
+                <p class="font-display text-cream mb-0" style="font-weight:600;">Rahul Krishnan</p>
+                <p class="text-cream-muted mb-0" style="font-size:0.8rem;">Product Manager, TechNova</p>
+              </div>
+            </div>
+            <div class="d-flex justify-content-center gap-1">
+              <i class="ri-star-fill" style="color:#FBBF24;"></i>
+              <i class="ri-star-fill" style="color:#FBBF24;"></i>
+              <i class="ri-star-fill" style="color:#FBBF24;"></i>
+              <i class="ri-star-fill" style="color:#FBBF24;"></i>
+              <i class="ri-star-half-fill" style="color:#FBBF24;"></i>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /track -->
+
+      <!-- Dots -->
+      <div class="d-flex justify-content-center gap-2 mt-4">
+        <button class="t-dot active" data-idx="0" aria-label="Slide 1"></button>
+        <button class="t-dot" data-idx="1" aria-label="Slide 2"></button>
+        <button class="t-dot" data-idx="2" aria-label="Slide 3"></button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<hr class="divider" />
+
+
+<!-- ══════════════════════════════════════════════════════════
+     CTA SECTION
+══════════════════════════════════════════════════════════ -->
+<section id="cta" class="py-5 grid-bg position-relative">
+  <div class="container position-relative z-rel py-4">
+    <div class="cta-section text-center" data-aos="zoom-in">
+      <div class="section-tag mx-auto mb-3 d-inline-block">Ready to Build?</div>
+      <h2 class="section-title mb-3">Start Your Project<br/><span class="grad-text">Today</span></h2>
+      <p class="text-cream-muted mb-5 mx-auto" style="max-width:480px;font-size:1.05rem;">
+        Tell us about your idea and we'll turn it into a world-class digital product. Free consultation, no commitment.
+      </p>
+      <div class="cta-btns d-flex flex-wrap gap-3 justify-content-center">
+        <a href="#contact" class="btn btn-glow px-5 py-3 d-inline-flex align-items-center gap-2 text-decoration-none" style="font-size:1rem;">
+          <i class="ri-send-plane-line"></i> Get a Free Quote
+        </a>
+        <a href="https://wa.me/916384211078" target="_blank" rel="noopener"
+           class="btn btn-outline-glow px-5 py-3 d-inline-flex align-items-center gap-2 text-decoration-none" style="font-size:1rem;">
+          <i class="ri-whatsapp-line"></i> Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider" />
+
+
+<!-- ══════════════════════════════════════════════════════════
+     CONTACT SECTION
+══════════════════════════════════════════════════════════ -->
+<section id="contact" class="py-5 position-relative overflow-hidden">
+  <div class="orb orb-2" style="bottom:-100px;top:auto;left:-100px;right:auto;"></div>
+  <div class="container position-relative z-rel py-4">
+
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-tag">Let's Talk</div>
+      <h2 class="section-title fs-1">Get In <span class="grad-text">Touch</span></h2>
+      <p class="text-cream-muted mt-3 mx-auto" style="max-width:500px;">
+        Have a project in mind? Fill out the form and we'll get back to you within 24 hours.
+      </p>
+    </div>
+
+    <div class="row g-5 align-items-start">
+
+      <!-- Info -->
+      <div class="col-12 col-md-5" data-aos="fade-right">
+
+        <div class="contact-info-card glass-light">
+          <div class="contact-icon btn-glow"><i class="ri-phone-line"></i></div>
+          <div>
+            <p class="contact-label mb-1">Call / WhatsApp</p>
+            <div class="contact-value">
+              <a href="tel:+917094052841">+91 70940 52841</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-card glass-light">
+          <div class="contact-icon btn-glow"><i class="ri-mail-line"></i></div>
+          <div>
+            <p class="contact-label mb-1">Email Us</p>
+            <div class="contact-value">
+              <a href="mailto:jayaprakashr546@gmail.com">jayaprakashr546@gmail.com</a><br/>
+              <a href="mailto:santhoshjana73@gmail.com">santhoshjana73@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-card glass-light">
+          <div class="contact-icon btn-glow"><i class="ri-map-pin-line"></i></div>
+          <div>
+            <p class="contact-label mb-1">Location</p>
+            <div class="contact-value">Bangalore & Coimbatore, India</div>
+          </div>
+        </div>
+
+        <!-- Social Links -->
+        <p class="text-cream-muted mt-4 mb-3" style="font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;">Find us on</p>
+        <div class="d-flex gap-2">
+          <a href="https://github.com/santhosh-jana" target="_blank" rel="noopener" class="social-icon glass-light" aria-label="Santhosh GitHub">
+            <i class="ri-github-fill"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/santhoshjana/" target="_blank" rel="noopener" class="social-icon glass-light" aria-label="Santhosh LinkedIn">
+            <i class="ri-linkedin-fill"></i>
+          </a>
+          <a href="https://github.com/JayaPrakash0807" target="_blank" rel="noopener" class="social-icon glass-light" aria-label="Jayaprakash GitHub">
+            <i class="ri-github-fill"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="col-12 col-md-7" data-aos="fade-left">
+        <!--
+          ✅ Formspree integrated
+        -->
+        <form id="contact-form" action="https://formspree.io/f/mpwvydyz" method="POST"
+              class="glass p-4 p-lg-5 rounded-4">
+
+          <div class="mb-4">
+            <label class="form-label-custom">Your Name</label>
+            <input type="text" name="name" required placeholder="John Doe" class="form-field form-control" />
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label-custom">Email Address</label>
+            <input type="email" name="email" required placeholder="john@example.com" class="form-field form-control" />
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label-custom">Project Budget</label>
+            <select name="budget" class="form-field form-select">
+              <option value="" style="background:#0d0b1e;">Select a range</option>
+              <option value="Under ₹10,000" style="background:#0d0b1e;">Under ₹10,000</option>
+              <option value="₹10,000 – ₹50,000" style="background:#0d0b1e;">₹10,000 – ₹50,000</option>
+              <option value="₹50,000 – ₹2,00,000" style="background:#0d0b1e;">₹50,000 – ₹2,00,000</option>
+              <option value="₹2,00,000+" style="background:#0d0b1e;">₹2,00,000+</option>
+            </select>
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label-custom">Message</label>
+            <textarea name="message" rows="5" required placeholder="Tell us about your project…"
+                      class="form-field form-control" style="resize:none;"></textarea>
+          </div>
+
+          <button type="submit" id="submit-btn"
+                  class="btn btn-glow w-100 py-3 d-flex align-items-center justify-content-center gap-2"
+                  style="font-size:1rem;">
+            <i class="ri-send-plane-line"></i> Send Message
+          </button>
+
+          <!-- Success message -->
+          <div id="form-success" class="mt-3">
+            <i class="ri-checkbox-circle-line text-tb" style="font-size:1.8rem;"></i>
+            <p class="text-cream fw-semibold mt-2 mb-1">Message sent successfully!</p>
+            <p class="text-cream-muted" style="font-size:0.875rem;">We'll get back to you within 24 hours.</p>
+          </div>
+
+        </form>
+      </div>
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="row g-4 mb-5">
+
+      <!-- Brand -->
+      <div class="col-12 col-md-5">
+        <div class="d-flex align-items-center gap-2 mb-3">
+          <img src="./devdued_logo.svg" alt="devdude logo" width="32" height="32" style="border-radius:8px;" />
+          <span class="font-display text-cream" style="font-size:1.1rem;font-weight:700;">
+            dev<span class="grad-text-tb">dude</span>
+          </span>
+        </div>
+        <p class="text-cream-muted" style="font-size:0.875rem;line-height:1.7;max-width:320px;">
+          Two expert developers. One shared mission — to build digital products that are fast, beautiful, and built to last.
+        </p>
+      </div>
+
+      <!-- Portfolios -->
+      <div class="col-6 col-md-3 offset-md-1">
+        <p class="footer-heading">Portfolios</p>
+        <a href="https://santhosh-jana.github.io/My-portfolio-v1/" target="_blank" rel="noopener" class="footer-link">
+          <i class="ri-external-link-line text-tb me-1" style="font-size:0.75rem;"></i> Santhosh Jana
+        </a>
+        <a href="https://jayaprakash-protfolio.netlify.app/" target="_blank" rel="noopener" class="footer-link">
+          <i class="ri-external-link-line text-tb me-1" style="font-size:0.75rem;"></i> Jayaprakash R.
+        </a>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-6 col-md-3">
+        <p class="footer-heading">Quick Links</p>
+        <a href="#services"  class="footer-link">Services</a>
+        <a href="#portfolio" class="footer-link">Portfolio</a>
+        <a href="#contact"   class="footer-link">Contact</a>
+      </div>
+
+    </div><!-- /row -->
+
+    <hr class="divider mb-4" />
+
+    <div class="d-flex flex-column flex-sm-row align-items-center justify-content-between gap-3">
+      <p class="mb-0" style="color:rgba(234,232,216,0.3);font-size:0.875rem;">© 2025 devdude. All rights reserved.</p>
+      <div class="d-flex gap-2">
+        <a href="https://github.com/santhosh-jana" target="_blank" rel="noopener" class="social-icon glass-light" aria-label="GitHub">
+          <i class="ri-github-fill"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/santhoshjana/" target="_blank" rel="noopener" class="social-icon glass-light" aria-label="LinkedIn">
+          <i class="ri-linkedin-fill"></i>
+        </a>
+        <a href="https://github.com/JayaPrakash0807" target="_blank" rel="noopener" class="social-icon glass-light" aria-label="GitHub">
+          <i class="ri-github-fill"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+</main>
+
+<!-- ══════════════════════════════════════════════════════════
+     FLOATING BUTTONS
+══════════════════════════════════════════════════════════ -->
+
+<!-- WhatsApp -->
+<a id="wa-btn" class="fab" href="https://wa.me/916384211078?text=Hi%20devdude%2C%20I%20have%20a%20project%20to%20discuss!"
+   target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <i class="ri-whatsapp-line" style="font-size:1.4rem;color:white;"></i>
+</a>
+
+<!-- Scroll to Top -->
+<button id="top-btn" class="fab glass btn-glow" aria-label="Back to top">
+  <i class="ri-arrow-up-line" style="font-size:1.2rem;color:var(--cream);"></i>
+</button>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     SCRIPTS
+══════════════════════════════════════════════════════════ -->
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<!-- Custom JS -->
+<script src="./main.js"></script>
+
+</body>
+</html>
